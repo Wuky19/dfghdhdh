@@ -36,6 +36,55 @@
     </div>
   </section>
   <section class="service-notice" aria-label="안전 안내"><span class="service-notice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3.5 21 20H3L12 3.5Z"></path><path d="M12 9v5"></path><circle cx="12" cy="17" r=".7" fill="currentColor" stroke="none"></circle></svg></span><div><h2>안전을 위해 확인해 주세요</h2><p>이상 작동이 발생하면 무리하게 제품을 분해하거나 직접 수리하지 마세요. 제품 사용설명서의 안전 주의사항을 확인하고, 필요한 경우 공식 서비스 안내를 이용해 주세요.</p></div></section>
+  <section class="service-apply" id="service-apply" aria-labelledby="service-apply-title">
+    <div class="service-section-head">
+      <p class="service-kicker">A/S APPLICATION</p>
+      <h2 id="service-apply-title">A/S 신청하기</h2>
+      <p>제품과 증상 정보를 입력해 신청 과정을 확인해 보세요.</p>
+    </div>
+    <div class="service-demo-notice" role="note">
+      <strong>시연용 신청 화면입니다.</strong>
+      <span>실제 접수 시스템과 연결되어 있지 않습니다. 이름과 연락처에는 실제 개인정보 대신 임의의 테스트 정보를 입력해 주세요.</span>
+    </div>
+    <form class="service-apply-form" id="service-apply-form">
+      <fieldset>
+        <legend>제품 정보</legend>
+        <div class="service-form-grid">
+          <label class="service-field"><span>제품 종류 <em>*</em></span>
+            <select name="product" required>
+              <option value="">제품 종류를 선택해 주세요</option>
+              <option>레인지후드</option><option>전기쿡탑</option><option>환기 시스템</option><option>빌트인 가전</option><option>기타</option>
+            </select>
+          </label>
+          <label class="service-field"><span>제품명 / 모델명 <em>*</em></span>
+            <input type="text" name="model" placeholder="예: 제품명 또는 모델명 입력" required>
+          </label>
+          <label class="service-field"><span>구매 또는 설치일</span>
+            <input type="date" name="purchase-date">
+          </label>
+          <label class="service-field"><span>증상 유형 <em>*</em></span>
+            <select name="symptom" required>
+              <option value="">증상 유형을 선택해 주세요</option>
+              <option>전원이 켜지지 않음</option><option>작동이 원활하지 않음</option><option>소음 또는 진동 발생</option><option>외관 및 부품 이상</option><option>기타 문의</option>
+            </select>
+          </label>
+        </div>
+        <label class="service-field service-field-full"><span>증상 상세 내용 <em>*</em></span>
+          <textarea name="details" rows="5" placeholder="문제가 발생한 상황과 증상을 입력해 주세요." required></textarea>
+        </label>
+      </fieldset>
+      <fieldset>
+        <legend>신청자 정보 <small>시연용 임의 정보를 입력해 주세요.</small></legend>
+        <div class="service-form-grid">
+          <label class="service-field"><span>이름 <em>*</em></span><input type="text" name="applicant" placeholder="테스트용 이름" required></label>
+          <label class="service-field"><span>연락처 <em>*</em></span><input type="tel" name="phone" placeholder="예: 010-0000-0000" autocomplete="off" required></label>
+        </div>
+      </fieldset>
+      <label class="service-demo-agree"><input type="checkbox" required><span>실제 접수가 아닌 시연용 화면이며, 임의의 테스트 정보를 입력했음을 확인했습니다. <em>*</em></span></label>
+      <div class="service-form-actions"><button type="submit" class="service-submit-btn">신청 내용 확인하기 <span aria-hidden="true">→</span></button><p>필수 항목(*)을 입력하면 시연용 확인 메시지가 표시됩니다.</p></div>
+      <p class="service-form-result" id="service-form-result" role="status" aria-live="polite" hidden><strong>입력 확인이 완료되었습니다.</strong> 시연용 화면이므로 실제 A/S 접수는 진행되지 않았습니다.</p>
+    </form>
+  </section>
   <section class="service-faq" aria-labelledby="service-faq-title">
     <div class="service-section-head"><p class="service-kicker">QUICK HELP</p><h2 id="service-faq-title">A/S 관련 자주 묻는 질문</h2></div>
     <a href="faq.html#faq-list"><span><strong>제품 모델명은 어디에서 확인할 수 있나요?</strong><small>제품 본체의 라벨이나 제품 관련 문서를 확인해 주세요.</small></span><b aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg></b></a>
@@ -47,5 +96,5 @@
 </div>
 </main>
 <footer class="foot"><div class="wrap"><div class="foot-top"><p class="logo light">HAATZ</p><div class="foot-sns" aria-label="공식 채널"><a href="https://www.instagram.com/haatz_korea/" target="_blank" rel="noopener" aria-label="인스타그램">Instagram</a><a href="https://blog.naver.com/haatz_official" target="_blank" rel="noopener" aria-label="블로그">Blog</a><a href="https://www.youtube.com/@_haatz" target="_blank" rel="noopener" aria-label="유튜브">YouTube</a></div></div><ul class="foot-links"><li><a href="../index.html">메인페이지</a></li><li><a href="../customer.html">고객지원</a></li><li><a href="../pr-center/news.html">홍보센터</a></li></ul><p class="copy">HAATZ WEBSITE RENEWAL</p></div></footer>
-<script src="../js/product-nav.js?v=20261126-6"></script>
+<script src="../js/product-nav.js?v=20261126-6"></script><script src="../js/service.js"></script>
 </body></html>
