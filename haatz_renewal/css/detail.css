@@ -265,3 +265,26 @@
 @media(max-width:760px){
   .pr-news-hero{padding-left:7%;padding-right:7%}
 }
+
+/* 홍보센터 HERO 문구를 다른 페이지의 공통 wrap 왼쪽 기준선에 맞춤 */
+@media(min-width:769px){
+  .subpage .pr-news-hero{
+    justify-content:flex-start;
+    padding-left:max(24px,calc((100vw - 1240px)/2));
+    padding-right:24px;
+  }
+  .subpage .pr-news-hero .pr-news-hero-in{
+    width:100%;
+    max-width:1240px;
+    margin-left:0;
+    margin-right:0;
+  }
+}
+@media(max-width:768px){
+  .subpage .pr-news-hero .pr-news-hero-in{
+    width:calc(100% - 48px);
+    max-width:1240px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+}
