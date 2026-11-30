@@ -1,0 +1,61 @@
+/* 고객지원 하위 페이지 공통 UI */
+.support-detail{background:#f7f8f8}
+.support-page-intro{margin-top:34px;padding:42px 46px;border-radius:12px;background:#eef6f9}
+.support-kicker{margin:0 0 12px;color:#1686ad;font-size:12px;font-weight:800;letter-spacing:.14em}
+.support-page-intro h2{margin:0 0 14px;color:#202a30;font-size:clamp(25px,3vw,36px);line-height:1.4;letter-spacing:-.045em}
+.support-page-intro p:last-child{max-width:760px;margin:0;color:#667078;font-size:15px;line-height:1.85}
+.support-page-section{margin-top:72px}
+.support-page-heading{margin-bottom:24px}
+.support-page-heading h2{margin:0 0 9px;color:#202a30;font-size:clamp(23px,3vw,30px);letter-spacing:-.04em}
+.support-page-heading>p:last-child{margin:0;color:#667078;font-size:14px;line-height:1.7}
+.support-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.support-info-grid-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.support-info-card{min-height:180px;padding:25px;border:1px solid #e2e8eb;border-radius:9px;background:#fff}
+.support-card-number{display:block;margin-bottom:22px;color:#1686ad;font-size:13px;font-weight:800;letter-spacing:.08em}
+.support-info-card h3{margin:0 0 9px;color:#25313a;font-size:18px}
+.support-info-card p{margin:0;color:#667078;font-size:14px;line-height:1.8}
+.support-callout{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px;padding:30px 34px;border-radius:10px;background:#202a30;color:#fff}
+.support-callout h2{margin:0 0 8px;font-size:21px}
+.support-callout p{margin:0;color:#d2d9dc;font-size:14px;line-height:1.7}
+.support-callout .subpage-btn{flex:none;background:#fff;border-color:#fff;color:#202a30}
+.support-empty{display:flex;align-items:center;flex-direction:column;margin-top:22px;padding:54px 24px;border:1px dashed #cbd6db;border-radius:10px;background:#fff;text-align:center}
+.support-empty-icon{display:grid;place-items:center;width:54px;height:54px;margin-bottom:17px;border-radius:50%;background:#eef7fb;color:#1686ad}
+.support-empty-icon svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.support-empty h3{margin:0 0 8px;color:#25313a;font-size:18px}
+.support-empty p{max-width:600px;margin:0 0 20px;color:#77838a;font-size:14px;line-height:1.8}
+.support-note{margin-top:24px;padding:24px 28px;border:1px solid #dce8ed;border-radius:8px;background:#f0f7fa}
+.support-note strong{display:block;margin-bottom:7px;color:#25313a;font-size:15px}
+.support-note p{margin:0;color:#667078;font-size:14px;line-height:1.8}
+.support-search-form,.support-form{margin-top:28px;padding:32px;border:1px solid #e3e9ec;border-radius:10px;background:#fff}
+.support-search-form>label,.support-form label{display:flex;flex-direction:column;gap:9px;color:#35434a;font-size:14px;font-weight:700}
+.support-search-control{display:flex;gap:12px;margin-top:10px}
+.support-search-control input,.support-form input,.support-form select,.support-form textarea,.support-search-form select{width:100%;min-width:0;min-height:48px;padding:12px 14px;border:1px solid #dce3e6;border-radius:6px;background:#fff;color:#25313a;font:inherit;font-weight:400;outline:none}
+.support-search-control input:focus,.support-form input:focus,.support-form select:focus,.support-form textarea:focus,.support-search-form select:focus{border-color:#1686ad;box-shadow:0 0 0 3px rgba(22,134,173,.12)}
+.support-search-control .subpage-btn{flex:none}
+.support-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;margin:24px 0}
+.support-form-grid label{min-width:0}
+.support-form-grid label span{color:#35434a;font-size:14px;font-weight:700}
+.support-form-grid em{color:#1686ad;font-style:normal}
+.support-form-grid textarea{min-height:140px;resize:vertical;line-height:1.7}
+.support-field-wide{grid-column:1/-1}
+.support-form-disclaimer{margin:0 0 20px;color:#899399;font-size:12px;line-height:1.7}
+.support-form-result{margin:18px 0 0;padding:16px 18px;border:1px solid #cfe5ed;border-radius:7px;background:#eef7fb;color:#52656d;font-size:14px;line-height:1.7}
+.support-form-result[hidden]{display:none}
+.support-form .subpage-btn,.support-search-form>.subpage-btn{cursor:pointer}
+.support-form .subpage-btn{font:inherit;font-size:14px}
+.support-form .subpage-btn:focus-visible,.support-search-form .subpage-btn:focus-visible{outline:3px solid rgba(22,134,173,.25);outline-offset:3px}
+.support-form-grid select,.support-search-form select{padding-right:44px;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2359666d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:16px}
+.support-bottom-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+@media(max-width:760px){
+ .support-page-intro{margin-top:26px;padding:30px 24px}
+ .support-page-section{margin-top:54px}
+ .support-info-grid,.support-info-grid-three,.support-form-grid{grid-template-columns:1fr}
+ .support-info-card{min-height:0;padding:22px}
+ .support-callout{align-items:flex-start;flex-direction:column;padding:26px 24px}
+ .support-callout .subpage-btn{width:100%}
+ .support-search-form,.support-form{padding:22px 18px}
+ .support-search-control{flex-direction:column}
+ .support-search-control .subpage-btn{width:100%}
+ .support-field-wide{grid-column:auto}
+ .support-bottom-links .subpage-btn{flex:1}
+}
