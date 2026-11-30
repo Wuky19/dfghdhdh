@@ -4,7 +4,7 @@
   const search = document.getElementById("faq-search");
   const count = document.getElementById("faq-count");
   const empty = document.getElementById("faq-empty");
-  const categoryButtons = [...document.querySelectorAll("[data-category]")];
+  const categoryButtons = [...document.querySelectorAll(".faq-categories [data-category]")];
 
   if (!list || !search || !count || !empty) return;
 
