@@ -122,8 +122,6 @@
 .service-field input:focus,.service-field select:focus,.service-field textarea:focus{border-color:#1686ad;box-shadow:0 0 0 3px rgba(22,134,173,.12)}
 .service-field input::placeholder,.service-field textarea::placeholder{color:#a0aab0}
 .service-field-full{margin-top:18px}
-.service-demo-agree{display:flex;gap:10px;align-items:flex-start;color:#59666d;font-size:13px;line-height:1.7}
-.service-demo-agree input{flex:none;width:17px;height:17px;margin:2px 0 0;accent-color:#1686ad}
 .service-form-actions{display:flex;align-items:center;gap:18px;margin-top:26px}
 .service-submit-btn{display:inline-flex;min-height:50px;align-items:center;justify-content:center;gap:20px;padding:0 24px;border:0;border-radius:5px;background:#1686ad;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:background .2s}
 .service-submit-btn:hover{background:#116d8d}
