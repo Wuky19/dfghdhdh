@@ -1,0 +1,57 @@
+/* A/S 신청 및 조회 페이지 */
+.service-page{background:#fff}
+.service-intro{display:flex;align-items:center;justify-content:space-between;gap:32px;margin-top:38px;padding:48px 54px;border-radius:12px;background:#eef6f9}
+.service-kicker{margin:0 0 12px;color:#1686ad;font-size:12px;font-weight:800;letter-spacing:.14em}
+.service-intro h2{margin:0 0 14px;color:#202a30;font-size:clamp(25px,3vw,36px);line-height:1.4;letter-spacing:-.045em}
+.service-intro p:not(.service-kicker){max-width:600px;margin:0;color:#667078;line-height:1.8}
+.service-intro-mark{display:grid;place-items:center;flex:0 0 150px;width:150px;height:150px;border:1px solid rgba(22,134,173,.2);border-radius:50%;color:#1686ad;font-size:38px;font-weight:800;letter-spacing:-.06em;background:rgba(255,255,255,.7)}
+.service-section{padding:78px 0 0}
+.service-section-head{max-width:720px;margin-bottom:28px}
+.service-section-head h2{margin:0 0 10px;color:#202a30;font-size:clamp(25px,3vw,34px);letter-spacing:-.045em}
+.service-section-head>p:last-child{margin:0;color:#667078;font-size:15px;line-height:1.8}
+.service-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:service}
+.service-steps li{position:relative;min-height:240px;padding:26px 25px;border:1px solid #e3e9ec;border-radius:10px;background:#fff}
+.service-step-no{position:absolute;top:22px;right:24px;color:#a1abb0;font-size:13px;font-weight:700;letter-spacing:.08em}
+.service-step-icon{display:grid;place-items:center;width:48px;height:48px;margin-bottom:24px;border-radius:50%;background:#eef7fb;color:#1686ad;font-size:23px}
+.service-steps h3,.service-check-grid h3{margin:0 0 9px;color:#25313a;font-size:19px}
+.service-steps p,.service-check-grid p{margin:0;color:#667078;font-size:14px;line-height:1.8}
+.service-check{margin-top:78px;padding:54px;background:#f7f8f8;border-radius:12px}
+.service-check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.service-check-grid article{display:flex;gap:18px;align-items:flex-start;padding:24px;background:#fff;border:1px solid #e6eaec;border-radius:8px}
+.service-check-grid article>span{flex:0 0 34px;color:#1686ad;font-size:13px;font-weight:800}
+.service-check-grid h3{font-size:17px}
+.service-notice{display:flex;gap:18px;align-items:flex-start;margin-top:24px;padding:26px 30px;border:1px solid #f0dfc6;border-radius:9px;background:#fffaf3}
+.service-notice-icon{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#f4e5cf;color:#94601d;font-weight:800}
+.service-notice h2{margin:0 0 7px;color:#5f482b;font-size:17px}
+.service-notice p{margin:0;color:#756650;font-size:14px;line-height:1.8}
+.service-faq{margin-top:78px}
+.service-faq .service-section-head{margin-bottom:18px}
+.service-faq>a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 8px;border-top:1px solid #e5eaec}
+.service-faq>a:last-child{border-bottom:1px solid #e5eaec}
+.service-faq strong,.service-faq small{display:block}
+.service-faq strong{color:#25313a;font-size:16px}
+.service-faq small{margin-top:6px;color:#77838a;font-size:14px;line-height:1.6}
+.service-faq b{color:#1686ad;font-size:20px}
+.service-contact{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:70px;padding:38px 42px;border-radius:10px;background:#202a30;color:#fff}
+.service-contact .service-kicker{color:#83d3ef}
+.service-contact h2{margin:0 0 8px;font-size:clamp(22px,3vw,30px)}
+.service-contact p:not(.service-kicker){margin:0;color:#d2d9dc;font-size:14px;line-height:1.7}
+.service-contact .subpage-btn{flex:none;background:#fff;border-color:#fff;color:#202a30}
+.service-contact .subpage-btn:hover{background:#eaf6fa;border-color:#eaf6fa}
+.service-disclaimer{margin:22px 0 0;color:#899399;font-size:12px;line-height:1.7}
+.service-page>.wrap>.subpage-actions{margin-top:28px}
+@media(max-width:760px){
+ .service-intro{align-items:flex-start;margin-top:26px;padding:30px 24px}
+ .service-intro-mark{flex-basis:76px;width:76px;height:76px;font-size:23px}
+ .service-section{padding-top:58px}
+ .service-steps{grid-template-columns:1fr;gap:10px}
+ .service-steps li{min-height:0;padding:22px}
+ .service-step-icon{margin-bottom:16px}
+ .service-check{margin-top:58px;padding:28px 20px}
+ .service-check-grid{grid-template-columns:1fr}
+ .service-notice{padding:22px 18px}
+ .service-faq{margin-top:58px}
+ .service-contact{align-items:flex-start;flex-direction:column;margin-top:54px;padding:30px 24px}
+ .service-contact .subpage-btn{width:100%}
+}
+@media(max-width:480px){.service-intro{gap:12px}.service-intro-mark{flex-basis:60px;width:60px;height:60px;font-size:18px}.service-check-grid article{padding:20px 16px}}
