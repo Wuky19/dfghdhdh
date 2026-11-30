@@ -55,3 +55,53 @@
  .service-contact .subpage-btn{width:100%}
 }
 @media(max-width:480px){.service-intro{gap:12px}.service-intro-mark{flex-basis:60px;width:60px;height:60px;font-size:18px}.service-check-grid article{padding:20px 16px}}
+
+/* 서비스 페이지 아이콘: 텍스트 글리프 대신 일관된 선형 SVG 사용 */
+.service-step-icon svg{
+  display:block;
+  width:23px;
+  height:23px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.service-step-icon{
+  flex:0 0 48px;
+}
+.service-notice-icon svg,
+.service-faq b svg,
+.service-contact-arrow svg{
+  display:block;
+  width:18px;
+  height:18px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.service-notice-icon svg{width:19px;height:19px}
+.service-faq b{
+  display:grid;
+  place-items:center;
+  flex:0 0 32px;
+  width:32px;
+  height:32px;
+  border:1px solid #dce7eb;
+  border-radius:50%;
+  transition:background-color .2s,border-color .2s,color .2s,transform .2s;
+}
+.service-faq>a:hover b,
+.service-faq>a:focus-visible b{
+  border-color:#1686ad;
+  background:#eef7fb;
+  color:#1686ad;
+  transform:translate(2px,-2px);
+}
+.service-contact-arrow{display:inline-flex;align-items:center;margin-left:8px;vertical-align:middle}
+.service-contact-arrow svg{width:16px;height:16px}
+@media(prefers-reduced-motion:reduce){
+ .service-faq b{transition:none}
+}
