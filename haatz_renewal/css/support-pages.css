@@ -59,3 +59,33 @@
  .support-field-wide{grid-column:auto}
  .support-bottom-links .subpage-btn{flex:1}
 }
+
+/* 유지관리 가이드 상세 콘텐츠 */
+.maintenance-intro{padding:46px 48px}
+.maintenance-intro p:last-child{max-width:850px}
+.maintenance-product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.maintenance-product-card{padding:28px 30px 26px;border:1px solid #e2e8eb;border-radius:10px;background:#fff}
+.maintenance-product-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;color:#1686ad;font-size:11px;font-weight:800;letter-spacing:.12em}
+.maintenance-product-mark{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#eef6f9;color:#1686ad}
+.maintenance-product-mark svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.maintenance-product-card h3{margin:0 0 9px;color:#25313a;font-size:21px}
+.maintenance-product-card>p{margin:0 0 16px;color:#667078;font-size:14px;line-height:1.8}
+.maintenance-product-card ul,.maintenance-routine ul{margin:0;padding-left:19px}
+.maintenance-product-card li,.maintenance-routine li{margin-top:8px;color:#59666d;font-size:13px;line-height:1.75}
+.maintenance-caution{margin:16px 0 0;color:#7b878d;font-size:12px;line-height:1.75}
+.maintenance-routine-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.maintenance-routine{padding:30px;border-radius:10px;background:#fff;border:1px solid #e2e8eb}
+.maintenance-routine>span{color:#1686ad;font-size:11px;font-weight:800;letter-spacing:.12em}
+.maintenance-routine h3{margin:12px 0 14px;color:#25313a;font-size:20px}
+.maintenance-safety-grid .support-info-card{min-height:170px}
+.maintenance-symptom-list{border-top:1px solid #dfe5e8;background:#fff}
+.maintenance-symptom-list>div{padding:22px 26px;border-bottom:1px solid #e8edef}
+.maintenance-symptom-list strong{display:block;margin-bottom:7px;color:#25313a;font-size:16px}
+.maintenance-symptom-list p{margin:0;color:#667078;font-size:14px;line-height:1.8}
+.maintenance-note{margin-top:32px}
+@media(max-width:760px){
+ .maintenance-intro{padding:30px 24px}
+ .maintenance-product-grid,.maintenance-routine-grid{grid-template-columns:1fr}
+ .maintenance-product-card,.maintenance-routine{padding:23px 21px}
+ .maintenance-symptom-list>div{padding:19px 18px}
+}
