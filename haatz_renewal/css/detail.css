@@ -249,3 +249,19 @@
   .news-list-toolbar{margin:24px 0 20px}
   .news-search{flex:1 1 auto}
 }
+
+/* 하츠 소식 페이지: 헤더 아래 여백 제거 및 HERO 문구 왼쪽 정렬 */
+.subpage:has(.pr-news-hero){
+  padding-top:0;
+}
+.pr-news-hero{
+  padding-left:max(10%, calc((100vw - 1120px)/2));
+  padding-right:max(10%, calc((100vw - 1120px)/2));
+}
+.pr-news-hero-in{
+  max-width:720px;
+  margin:0;
+}
+@media(max-width:760px){
+  .pr-news-hero{padding-left:7%;padding-right:7%}
+}
