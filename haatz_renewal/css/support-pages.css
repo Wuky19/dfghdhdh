@@ -115,3 +115,22 @@
  .policy-info-card,.policy-process-grid article{padding:23px 21px}
  .policy-terms-list>div{padding:19px 18px}
 }
+
+
+/* 공식 자료 링크 카드 */
+.support-document-card{display:flex;align-items:center;gap:24px;padding:28px;border:1px solid #e2e8eb;border-radius:10px;background:#fff}
+.support-document-icon{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:50%;background:#eef6f9;color:#1686ad}
+.support-document-icon svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.support-document-copy{flex:1;min-width:0}
+.support-document-label{display:block;margin-bottom:9px;color:#1686ad;font-size:11px;font-weight:800;letter-spacing:.12em}
+.support-document-copy h3{margin:0 0 9px;color:#25313a;font-size:19px}
+.support-document-copy p{margin:0 0 9px;color:#667078;font-size:14px;line-height:1.8}
+.support-document-copy small{color:#899399;font-size:12px}
+.support-document-actions{display:flex;flex:none;flex-direction:column;gap:9px}
+.support-text-link{display:inline-block;margin-top:16px;color:#1686ad;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.support-store-number{margin:12px 0 4px;color:#25313a;font-size:24px;font-weight:800;letter-spacing:-.03em}
+@media(max-width:760px){
+ .support-document-card{align-items:flex-start;flex-direction:column;padding:23px 21px}
+ .support-document-actions{width:100%;flex-direction:row}
+ .support-document-actions .subpage-btn{flex:1;text-align:center}
+}
