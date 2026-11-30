@@ -110,15 +110,13 @@
 /* 시연용 A/S 신청 폼 */
 .service-apply{margin-top:78px;padding:54px;background:#f7f8f8;border-radius:12px}
 .service-apply .service-section-head{margin-bottom:24px}
-.service-demo-notice{display:flex;gap:12px;align-items:flex-start;margin-bottom:28px;padding:17px 20px;border:1px solid #cfe5ed;border-radius:8px;background:#eef7fb;color:#52656d;font-size:13px;line-height:1.7}
-.service-demo-notice strong{flex:none;color:#167fa3}
 .service-apply-form{padding:30px;background:#fff;border:1px solid #e5eaec;border-radius:9px}
 .service-apply-form fieldset{min-width:0;margin:0 0 30px;padding:0;border:0}
 .service-apply-form legend{width:100%;margin-bottom:20px;padding-bottom:13px;border-bottom:1px solid #e7ecee;color:#25313a;font-size:18px;font-weight:800}
 .service-apply-form legend small{margin-left:8px;color:#899399;font-size:12px;font-weight:400}
 .service-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
 .service-field{display:flex;min-width:0;flex-direction:column;gap:9px;color:#35434a;font-size:14px;font-weight:700}
-.service-field em,.service-demo-agree em{color:#1686ad;font-style:normal}
+.service-field em{color:#1686ad;font-style:normal}
 .service-field input,.service-field select,.service-field textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid #dce3e6;border-radius:6px;background:#fff;color:#25313a;font:inherit;font-weight:400;outline:none}
 .service-field textarea{min-height:130px;resize:vertical;line-height:1.7}
 .service-field input:focus,.service-field select:focus,.service-field textarea:focus{border-color:#1686ad;box-shadow:0 0 0 3px rgba(22,134,173,.12)}
@@ -139,6 +137,11 @@
  .service-form-grid{grid-template-columns:1fr;gap:16px}
  .service-form-actions{align-items:flex-start;flex-direction:column;gap:10px}
  .service-submit-btn{width:100%}
- .service-demo-notice{flex-direction:column;gap:4px}
 }
 @media(prefers-reduced-motion:reduce){.service-submit-btn{transition:none}}
+
+/* 버튼 및 링크 아이콘의 SVG 정렬과 선 굵기 통일 */
+.service-submit-icon{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px}
+.service-submit-icon svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.service-faq b svg{width:18px;height:18px}
+.service-contact-arrow svg{width:16px;height:16px}
