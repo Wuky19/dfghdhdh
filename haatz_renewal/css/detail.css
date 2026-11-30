@@ -163,17 +163,22 @@
 .faq-tag{color:#1686ad;font-size:13px;font-weight:700}
 .faq-question-text{color:#25313a;font-size:16px;font-weight:600;line-height:1.5}
 .faq-toggle{
-  display:grid;
-  place-items:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 36px;
   width:36px;
   height:36px;
+  padding:0;
   border:1px solid #d6e0e5;
   border-radius:50%;
   background:#fff;
   color:#53616a;
+  font-family:Arial,sans-serif;
   font-size:22px;
   font-weight:400;
   line-height:1;
+  text-align:center;
   box-shadow:0 1px 3px rgba(25,45,55,.06);
   transition:border-color .2s,background-color .2s,color .2s,transform .25s,box-shadow .2s;
 }
