@@ -89,3 +89,29 @@
  .maintenance-product-card,.maintenance-routine{padding:23px 21px}
  .maintenance-symptom-list>div{padding:19px 18px}
 }
+
+
+/* 서비스 정책 페이지 */
+.policy-intro{padding:46px 48px}
+.policy-intro p:last-child{max-width:850px}
+.policy-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.policy-info-card{padding:28px 30px;border:1px solid #e2e8eb;border-radius:10px;background:#fff}
+.policy-info-card h3{margin:0 0 11px;color:#25313a;font-size:20px}
+.policy-info-card p{margin:0;color:#667078;font-size:14px;line-height:1.85}
+.policy-note{margin-top:18px}
+.policy-process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.policy-process-grid article{position:relative;padding:27px 24px;border:1px solid #e2e8eb;border-radius:9px;background:#fff}
+.policy-process-grid article>span{color:#1686ad;font-size:11px;font-weight:800;letter-spacing:.12em}
+.policy-process-grid h3{margin:15px 0 9px;color:#25313a;font-size:18px}
+.policy-process-grid p{margin:0;color:#667078;font-size:13px;line-height:1.8}
+.policy-terms-list{border-top:1px solid #dfe5e8;background:#fff}
+.policy-terms-list>div{padding:22px 26px;border-bottom:1px solid #e8edef}
+.policy-terms-list strong{display:block;margin-bottom:7px;color:#25313a;font-size:16px}
+.policy-terms-list p{margin:0;color:#667078;font-size:14px;line-height:1.8}
+.policy-callout{margin-top:64px}
+@media(max-width:760px){
+ .policy-intro{padding:30px 24px}
+ .policy-info-grid,.policy-process-grid{grid-template-columns:1fr}
+ .policy-info-card,.policy-process-grid article{padding:23px 21px}
+ .policy-terms-list>div{padding:19px 18px}
+}
