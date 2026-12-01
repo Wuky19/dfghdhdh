@@ -1,25 +1,180 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AristonotsirA</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="고영태의 웹 디자인, UI·UX 디자인, 웹 퍼블리싱 포트폴리오">
+  <meta name="theme-color" content="#101010">
+  <title>KO YOUNG TAE — PORTFOLIO 2026</title>
+  <style>
+    @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+    :root{--black:#101010;--white:#f5f4f0;--gray:#a7a7a2;--line:rgba(245,244,240,.2);--accent:#d7ff4f}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--black);color:var(--white);font-family:Pretendard,Arial,sans-serif;word-break:keep-all}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--accent);color:var(--black);padding:12px}
+    .skip-link:focus{left:8px}
+    .site-header{position:absolute;top:0;left:0;width:100%;z-index:10;padding:28px 5vw;display:flex;justify-content:space-between;align-items:center}
+    .brand{font-size:13px;font-weight:800;letter-spacing:.12em}
+    .nav{display:flex;gap:30px;font-size:12px;letter-spacing:.08em}
+    .nav a{color:#c8c8c2;transition:color .2s}
+    .nav a:hover,.nav a:focus-visible{color:var(--accent)}
+    .hero{min-height:100svh;padding:130px 5vw 54px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+    .hero-meta{display:flex;justify-content:space-between;gap:20px;color:var(--gray);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    .hero-title{font-size:clamp(76px,17.5vw,260px);line-height:.78;letter-spacing:-.095em;font-weight:850;margin:8vh 0 7vh;white-space:nowrap}
+    .hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:24px}
+    .hero-name{font-size:clamp(22px,3vw,42px);font-weight:700;letter-spacing:-.05em}
+    .hero-name span{display:block;margin-top:8px;color:var(--gray);font-size:12px;letter-spacing:.14em;font-weight:400}
+    .hero-role{text-align:right;color:#d1d1cb;font-size:12px;line-height:1.9;letter-spacing:.12em}
+    .side-year{position:absolute;left:1.6vw;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:left center;color:#777;font-size:11px;letter-spacing:.3em}
+    .scroll-note{position:absolute;right:5vw;bottom:30px;color:var(--gray);font-size:10px;letter-spacing:.16em}
+    .section{padding:130px 8vw;border-bottom:1px solid var(--line)}
+    .section-kicker{color:var(--accent);font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 22px}
+    .section-title{font-size:clamp(42px,7vw,100px);line-height:.98;letter-spacing:-.075em;margin:0 0 58px;font-weight:750}
+    .intro-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:9vw;align-items:start}
+    .intro-label{font-size:13px;color:var(--gray);letter-spacing:.12em}
+    .intro-copy{font-size:clamp(19px,2.3vw,30px);line-height:1.55;letter-spacing:-.045em;margin:0;max-width:760px}
+    .intro-copy strong{color:var(--accent);font-weight:600}
+    .project-list{display:grid;gap:22px}
+    .project{display:grid;grid-template-columns:1fr 1fr;min-height:330px;border:1px solid var(--line);transition:border-color .25s,transform .25s}
+    .project:hover{border-color:var(--accent);transform:translateY(-3px)}
+    .project-visual{min-height:330px;overflow:hidden;background:#20201e;display:flex;align-items:center;justify-content:center}
+    .project-visual img{width:100%;height:100%;max-height:430px;object-fit:cover;display:block;transition:transform .5s}
+    .project:hover .project-visual img{transform:scale(1.025)}
+    .project-visual.haatz{background:#e8e6df}
+    .project-visual.haatz img{object-fit:cover}
+    .project-visual.bruyerre{background:#281d17}
+    .project-visual.bruyerre img{object-fit:cover}
+    .project-info{padding:42px;display:flex;flex-direction:column;justify-content:space-between}
+    .project-number{color:var(--gray);font-size:11px;letter-spacing:.15em}
+    .project-info h3{font-size:clamp(28px,4vw,52px);letter-spacing:-.07em;margin:28px 0 12px}
+    .project-info p{font-size:14px;line-height:1.7;color:#b9b9b3;margin:0;max-width:420px}
+    .project-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+    .project-tags span{font-size:10px;border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:#d1d1cb}
+    .project-link{display:inline-flex;align-items:center;gap:12px;margin-top:34px;font-size:12px;letter-spacing:.1em}
+    .project-link b{font-size:18px;color:var(--accent);font-weight:400;transition:transform .2s}
+    .project-link:hover b{transform:translate(4px,-4px)}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+    .skill{padding:30px;min-height:175px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .skill strong{display:block;font-size:clamp(22px,3vw,38px);letter-spacing:-.05em;margin-bottom:14px}
+    .skill span{font-size:12px;line-height:1.6;color:var(--gray)}
+    .contact{padding:150px 8vw 90px;background:var(--accent);color:var(--black)}
+    .contact .section-kicker{color:#4c5a20}
+    .contact-title{font-size:clamp(54px,11vw,150px);line-height:.88;letter-spacing:-.09em;margin:0 0 60px}
+    .contact-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}
+    .contact-email{font-size:clamp(18px,2.5vw,30px);font-weight:600;border-bottom:1px solid currentColor;padding-bottom:8px}
+    .contact-caption{font-size:11px;line-height:1.7;text-align:right}
+    .footer{padding:24px 5vw;display:flex;justify-content:space-between;color:var(--gray);font-size:10px;letter-spacing:.1em}
+    @media(max-width:760px){
+      .site-header{padding:22px 6vw}.nav{gap:14px;font-size:10px}.nav a:nth-child(2){display:none}
+      .hero{padding:120px 6vw 65px;min-height:90svh}.hero-title{font-size:18vw;letter-spacing:-.09em;margin:10vh 0}
+      .hero-meta{font-size:9px}.side-year{display:none}.hero-bottom{align-items:start}.hero-role{font-size:10px}
+      .section{padding:88px 6vw}.section-title{margin-bottom:38px}
+      .intro-grid{grid-template-columns:1fr;gap:26px}
+      .project{grid-template-columns:1fr}.project-visual{min-height:230px;height:58vw;max-height:340px}
+      .project-info{padding:28px}.project-info h3{margin:22px 0 10px}
+      .skills-grid{grid-template-columns:repeat(2,1fr)}.skill{padding:22px;min-height:145px}
+      .contact{padding:100px 6vw 65px}.contact-bottom{align-items:start;flex-direction:column}.contact-caption{text-align:left}
+      .footer{padding:22px 6vw;gap:12px;flex-wrap:wrap}
+    }
+    @media(max-width:420px){.nav{gap:10px}.nav a{font-size:9px}.hero-role{max-width:130px}.skills-grid{grid-template-columns:1fr 1fr}.skill{padding:17px}.skill strong{font-size:22px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
 </head>
 <body>
-    <h1><a href="bruyerre/index.html">Hello Github!</a></h1>
-    <br>
-    <a href="BergerKing/login.html">버거킹 로그인 UI</a>
-    <br>
-    <a href="BergerKing/password-reset.html">비밀번호 변경 1</a> - 입력 전
-    <br>
-    <a href="BergerKing/password-reset-filled.html">비밀번호 변경 2</a> - 예시 값이 입력된 상태
-    <br>
-    <a href="https://wuky19.github.io/subway/">THE SCV 로그인 / 회원가입</a>
-    <br>
-    <a href="haatz_renewal/">하츠 리뉴얼</a>
-    <br>
-    <a href="haatz_renewal/product.html">하츠 리뉴얼 - 제품소개</a>
-    <br>
-    <a href="bruyerre/index.html">브로이어 초콜릿 상세페이지</a>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <a class="brand" href="#top">KO YOUNG TAE®</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#about">ABOUT</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <span class="side-year">SELECTED WORKS · 2026</span>
+      <div class="hero-meta"><span>WEB DESIGN / UI·UX / PUBLISHING</span><span>PORTFOLIO — 2026</span></div>
+      <h1 class="hero-title" id="hero-title">PORTFOLIO</h1>
+      <div class="hero-bottom">
+        <p class="hero-name">고영태<span>KO YOUNG TAE</span></p>
+        <p class="hero-role">WEB DESIGN<br>UI·UX DESIGN<br>WEB PUBLISHING</p>
+      </div>
+      <span class="scroll-note">SCROLL TO EXPLORE ↓</span>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <p class="section-kicker">01 — ABOUT</p>
+      <h2 class="section-title" id="about-title">DESIGN<br>WITH PURPOSE.</h2>
+      <div class="intro-grid">
+        <p class="intro-label">PROFILE / KO YOUNG TAE</p>
+        <p class="intro-copy">사용자의 입장에서 생각하고, 콘텐츠의 목적을 이해하며, <strong>더 쉽고 명확한 경험</strong>을 만드는 웹 디자이너를 목표로 합니다.</p>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <p class="section-kicker">02 — SELECTED PROJECTS</p>
+      <h2 class="section-title" id="projects-title">PROJECTS.</h2>
+      <div class="project-list">
+        <article class="project">
+          <a class="project-visual haatz" href="./haatz_renewal/" aria-label="하츠 웹사이트 리뉴얼 프로젝트 보기">
+            <img src="./haatz_renewal/img/finder-bg.webp" alt="하츠 맞춤 제품 찾기 페이지 이미지" loading="lazy">
+          </a>
+          <div class="project-info">
+            <div>
+              <span class="project-number">PROJECT 01 / WEB RENEWAL</span>
+              <h3>HAATZ</h3>
+              <p>제품 탐색 과정과 정보 구조를 개선하는 데 초점을 둔 하츠 공식 웹사이트 리뉴얼 프로젝트입니다.</p>
+              <div class="project-tags"><span>WEB DESIGN</span><span>UI·UX</span><span>HTML / CSS / JS</span></div>
+            </div>
+            <a class="project-link" href="./haatz_renewal/">VIEW PROJECT <b>↗</b></a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project-visual bruyerre" href="./bruyerre/" aria-label="브로이어 초콜릿 상세페이지 프로젝트 보기">
+            <img src="./bruyerre/img/브로이어%2016P%20상세페이지%20%C2%B7%20정리본.png" alt="브로이어 초콜릿 상세페이지 디자인" loading="lazy">
+          </a>
+          <div class="project-info">
+            <div>
+              <span class="project-number">PROJECT 02 / DETAIL PAGE</span>
+              <h3>BRUYERRE</h3>
+              <p>브랜드와 제품의 특징을 시각적으로 전달하고, 제품 정보의 흐름을 구성한 초콜릿 상세페이지 프로젝트입니다.</p>
+              <div class="project-tags"><span>WEB DESIGN</span><span>DETAIL PAGE</span><span>VISUAL DESIGN</span></div>
+            </div>
+            <a class="project-link" href="./bruyerre/">VIEW PROJECT <b>↗</b></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <p class="section-kicker">03 — SKILLS</p>
+      <h2 class="section-title" id="skills-title">TOOLS &<br>CAPABILITIES.</h2>
+      <div class="skills-grid">
+        <div class="skill"><strong>UI / UX</strong><span>사용자 흐름과 정보 구조를 고려한 화면 설계</span></div>
+        <div class="skill"><strong>WEB DESIGN</strong><span>브랜드와 콘텐츠 목적에 맞는 웹 화면 디자인</span></div>
+        <div class="skill"><strong>FIGMA</strong><span>와이어프레임 및 UI 화면 구성</span></div>
+        <div class="skill"><strong>HTML</strong><span>의미와 구조를 고려한 시맨틱 마크업</span></div>
+        <div class="skill"><strong>CSS</strong><span>레이아웃, 스타일 및 반응형 화면 구현</span></div>
+        <div class="skill"><strong>JAVASCRIPT</strong><span>웹 화면에 필요한 기본 인터랙션 구현</span></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p class="section-kicker">04 — CONTACT</p>
+      <h2 class="contact-title" id="contact-title">LET'S<br>CONNECT.</h2>
+      <div class="contact-bottom">
+        <a class="contact-email" href="mailto:">CONTACT ME ↗</a>
+        <p class="contact-caption">KO YOUNG TAE<br>WEB DESIGN · UI·UX · PUBLISHING<br>© 2026 SELECTED WORKS</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>KO YOUNG TAE — PORTFOLIO</span><span>DESIGNED & BUILT WITH HTML / CSS</span></footer>
 </body>
 </html>
