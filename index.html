@@ -65,6 +65,11 @@
     .contact-title{font-size:clamp(54px,11vw,150px);line-height:.88;letter-spacing:-.09em;margin:0 0 60px}
     .contact-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}
     .contact-email{font-size:clamp(18px,2.5vw,30px);font-weight:600;border-bottom:1px solid currentColor;padding-bottom:8px}
+    .contact-email{background:none;border:0;border-bottom:1px solid currentColor;cursor:pointer;text-align:left}
+    .contact-details{margin-top:24px;display:flex;flex-direction:column;gap:8px}
+    .contact-details[hidden]{display:none}
+    .contact-detail-label{font-size:10px;letter-spacing:.16em;color:#4c5a20}
+    .contact-details a{width:fit-content;font-size:clamp(17px,2vw,24px);font-weight:600;border-bottom:1px solid currentColor;padding-bottom:4px}
     .contact-caption{font-size:11px;line-height:1.7;text-align:right}
     .footer{padding:24px 5vw;display:flex;justify-content:space-between;color:var(--gray);font-size:10px;letter-spacing:.1em}
     @media(max-width:760px){
@@ -169,12 +174,29 @@
       <p class="section-kicker">04 — CONTACT</p>
       <h2 class="contact-title" id="contact-title">LET'S<br>CONNECT.</h2>
       <div class="contact-bottom">
-        <a class="contact-email" href="mailto:">CONTACT ME ↗</a>
+        <div>
+          <button class="contact-email" id="contact-toggle" type="button" aria-expanded="false" aria-controls="contact-details">CONTACT ME ↗</button>
+          <div class="contact-details" id="contact-details" hidden>
+            <span class="contact-detail-label">EMAIL ADDRESS</span>
+            <a href="mailto:a01049937431@gmail.com">a01049937431@gmail.com</a>
+          </div>
+        </div>
         <p class="contact-caption">KO YOUNG TAE<br>WEB DESIGN · UI·UX · PUBLISHING<br>© 2026 SELECTED WORKS</p>
       </div>
     </section>
   </main>
 
   <footer class="footer"><span>KO YOUNG TAE — PORTFOLIO</span><span>DESIGNED & BUILT WITH HTML / CSS</span></footer>
+  <script>
+    const contactToggle = document.getElementById('contact-toggle');
+    const contactDetails = document.getElementById('contact-details');
+
+    contactToggle.addEventListener('click', () => {
+      const isExpanded = contactToggle.getAttribute('aria-expanded') === 'true';
+      contactToggle.setAttribute('aria-expanded', String(!isExpanded));
+      contactDetails.hidden = isExpanded;
+      contactToggle.textContent = isExpanded ? 'CONTACT ME ↗' : 'CLOSE CONTACT ×';
+    });
+  </script>
 </body>
 </html>
