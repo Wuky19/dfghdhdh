@@ -80,6 +80,11 @@
     .contact-caption{font-size:11px;line-height:1.7;text-align:right}
     .footer{padding:24px 5vw;display:flex;justify-content:space-between;color:var(--gray);font-size:10px;letter-spacing:.1em}
 
+    /* Subtle ambient motion for the hero's idle state */
+    .hero::before{content:"";position:absolute;z-index:0;pointer-events:none;width:min(68vw,900px);aspect-ratio:1;left:16%;top:8%;border-radius:50%;background:radial-gradient(circle,rgba(215,255,79,.105) 0%,rgba(215,255,79,.035) 34%,transparent 70%);filter:blur(24px);animation:ambientDrift 16s ease-in-out infinite alternate}
+    .hero-meta,.hero-title,.hero-bottom{position:relative;z-index:1}
+    .side-year,.scroll-note{z-index:2}
+    @keyframes ambientDrift{0%{transform:translate3d(-5%,2%,0) scale(.92);opacity:.65}50%{opacity:1}100%{transform:translate3d(8%,8%,0) scale(1.08);opacity:.78}}
     /* Modern agency interactions */
     @keyframes heroRise{from{opacity:0;transform:translateY(42px);filter:blur(8px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
     .hero-title{animation:heroRise 1s cubic-bezier(.2,.75,.25,1) both;animation-delay:.15s}
@@ -103,6 +108,7 @@
     .contact-email:hover{opacity:.7;letter-spacing:.04em}
     @media(prefers-reduced-motion:reduce){
       .hero-title,.hero-meta,.hero-bottom{animation:none!important}
+      .hero::before{animation:none!important}
       .reveal,.reveal-ready .reveal{opacity:1!important;transform:none!important;transition:none!important}
       .project,.project-visual img,.skill,.skill::after{transition:none!important}
     }
