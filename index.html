@@ -60,17 +60,6 @@
     .original-link b{color:#c7c7c1}
     .project-link:hover b{transform:translate(4px,-4px)}
     .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-    .skill{padding:0;min-height:175px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column}
-    .skill-trigger{width:100%;height:100%;min-height:175px;padding:30px;background:transparent;color:inherit;border:0;text-align:left;display:flex;flex-direction:column;align-items:flex-start;cursor:pointer}
-    .skill-trigger strong{display:block;font-size:clamp(22px,3vw,38px);letter-spacing:-.05em;margin-bottom:14px;transition:color .3s}
-    .skill-trigger>span:not(.skill-more){font-size:12px;line-height:1.6;color:var(--gray)}
-    .skill-more{margin-top:auto;padding-top:18px;color:var(--accent);font-size:10px;letter-spacing:.12em}
-    .skill-detail{margin:0;padding:0 30px 26px;color:#d1d1cb;font-size:12px;line-height:1.75}
-    .skill-detail[hidden]{display:none}
-    .skill-trigger[aria-expanded="true"] strong{color:var(--accent)}
-    .skill-trigger[aria-expanded="true"] .skill-more{font-size:0}
-    .skill-trigger[aria-expanded="true"] .skill-more::after{content:"CLOSE −";font-size:10px}
-    .skill-trigger:focus-visible{outline:2px solid var(--accent);outline-offset:-5px}
     .skill strong{display:block;font-size:clamp(22px,3vw,38px);letter-spacing:-.05em;margin-bottom:14px}
     .skill span{font-size:12px;line-height:1.6;color:var(--gray)}
     .contact{padding:150px 8vw 90px;background:var(--accent);color:var(--black)}
@@ -102,7 +91,7 @@
     .skill::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .4s}
     .skill:hover{background:rgba(215,255,79,.055);transform:translateY(-4px)}
     .skill:hover::after{transform:scaleX(1)}
-    .skill:hover .skill-trigger strong{color:var(--accent)}
+    .skill:hover strong{color:var(--accent)}
     .project-link{transition:color .25s}
     .project-link:hover{color:var(--accent)}
     .contact-email{transition:opacity .25s,letter-spacing .25s}
@@ -121,11 +110,11 @@
       .intro-grid{grid-template-columns:1fr;gap:26px}
       .project{grid-template-columns:1fr}.project-visual{min-height:230px;height:58vw;max-height:340px}
       .project-info{padding:28px}.project-info h3{margin:22px 0 10px}
-      .skills-grid{grid-template-columns:repeat(2,1fr)}.skill{min-height:145px}.skill-trigger{min-height:145px;padding:22px}.skill-detail{padding:0 22px 22px}
+      .skills-grid{grid-template-columns:repeat(2,1fr)}.skill{padding:22px;min-height:145px}
       .contact{padding:100px 6vw 65px}.contact-bottom{align-items:start;flex-direction:column}.contact-caption{text-align:left}
       .footer{padding:22px 6vw;gap:12px;flex-wrap:wrap}
     }
-    @media(max-width:420px){.nav{gap:10px}.nav a{font-size:9px}.hero-role{max-width:130px}.skills-grid{grid-template-columns:1fr 1fr}.skill-trigger{padding:17px}.skill-trigger strong{font-size:22px}.skill-detail{padding:0 17px 18px}}
+    @media(max-width:420px){.nav{gap:10px}.nav a{font-size:9px}.hero-role{max-width:130px}.skills-grid{grid-template-columns:1fr 1fr}.skill{padding:17px}.skill strong{font-size:22px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
@@ -208,42 +197,12 @@
       <p class="section-kicker">03 — SKILLS</p>
       <h2 class="section-title" id="skills-title">TOOLS &<br>CAPABILITIES.</h2>
       <div class="skills-grid">
-        <article class="skill">
-          <button class="skill-trigger" type="button" aria-expanded="false" aria-controls="skill-uiux-detail">
-            <strong>UI / UX</strong><span>사용자 흐름과 정보 구조를 고려한 화면 설계</span><span class="skill-more">VIEW DETAILS +</span>
-          </button>
-          <p class="skill-detail" id="skill-uiux-detail" hidden>사용자가 원하는 정보를 쉽게 찾고 다음 행동을 결정할 수 있도록 화면 구조와 이용 흐름을 설계합니다.</p>
-        </article>
-        <article class="skill">
-          <button class="skill-trigger" type="button" aria-expanded="false" aria-controls="skill-web-detail">
-            <strong>WEB DESIGN</strong><span>브랜드와 콘텐츠 목적에 맞는 웹 화면 디자인</span><span class="skill-more">VIEW DETAILS +</span>
-          </button>
-          <p class="skill-detail" id="skill-web-detail" hidden>브랜드의 특징과 콘텐츠 우선순위를 고려해 컬러, 타이포그래피, 이미지, 레이아웃을 구성합니다.</p>
-        </article>
-        <article class="skill">
-          <button class="skill-trigger" type="button" aria-expanded="false" aria-controls="skill-figma-detail">
-            <strong>FIGMA</strong><span>와이어프레임 및 UI 화면 구성</span><span class="skill-more">VIEW DETAILS +</span>
-          </button>
-          <p class="skill-detail" id="skill-figma-detail" hidden>와이어프레임과 UI 시안을 제작하고, 컴포넌트와 프레임을 활용해 화면을 정리합니다.</p>
-        </article>
-        <article class="skill">
-          <button class="skill-trigger" type="button" aria-expanded="false" aria-controls="skill-html-detail">
-            <strong>HTML</strong><span>의미와 구조를 고려한 시맨틱 마크업</span><span class="skill-more">VIEW DETAILS +</span>
-          </button>
-          <p class="skill-detail" id="skill-html-detail" hidden>콘텐츠의 의미에 맞는 시맨틱 태그를 사용해 웹 문서의 구조와 접근성을 고려합니다.</p>
-        </article>
-        <article class="skill">
-          <button class="skill-trigger" type="button" aria-expanded="false" aria-controls="skill-css-detail">
-            <strong>CSS</strong><span>레이아웃, 스타일 및 반응형 화면 구현</span><span class="skill-more">VIEW DETAILS +</span>
-          </button>
-          <p class="skill-detail" id="skill-css-detail" hidden>Flexbox와 Grid 등을 활용해 화면을 배치하고 다양한 화면 크기에 맞춰 스타일을 조정합니다.</p>
-        </article>
-        <article class="skill">
-          <button class="skill-trigger" type="button" aria-expanded="false" aria-controls="skill-js-detail">
-            <strong>JAVASCRIPT</strong><span>웹 화면에 필요한 기본 인터랙션 구현</span><span class="skill-more">VIEW DETAILS +</span>
-          </button>
-          <p class="skill-detail" id="skill-js-detail" hidden>이벤트와 DOM 조작을 활용해 버튼, 탭, 펼침 메뉴 등 사용자 동작에 반응하는 기능을 구현합니다.</p>
-        </article>
+        <div class="skill"><strong>UI / UX</strong><span>사용자 흐름과 정보 구조를 고려한 화면 설계</span></div>
+        <div class="skill"><strong>WEB DESIGN</strong><span>브랜드와 콘텐츠 목적에 맞는 웹 화면 디자인</span></div>
+        <div class="skill"><strong>FIGMA</strong><span>와이어프레임 및 UI 화면 구성</span></div>
+        <div class="skill"><strong>HTML</strong><span>의미와 구조를 고려한 시맨틱 마크업</span></div>
+        <div class="skill"><strong>CSS</strong><span>레이아웃, 스타일 및 반응형 화면 구현</span></div>
+        <div class="skill"><strong>JAVASCRIPT</strong><span>웹 화면에 필요한 기본 인터랙션 구현</span></div>
       </div>
     </section>
 
@@ -283,21 +242,6 @@
       }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
       revealTargets.forEach(element => revealObserver.observe(element));
     }
-
-    // Skills cards: reveal one detail panel at a time.
-    document.querySelectorAll('.skill-trigger').forEach(button => {
-      button.addEventListener('click', () => {
-        const willOpen = button.getAttribute('aria-expanded') !== 'true';
-        document.querySelectorAll('.skill-trigger').forEach(otherButton => {
-          otherButton.setAttribute('aria-expanded', 'false');
-          document.getElementById(otherButton.getAttribute('aria-controls')).hidden = true;
-        });
-        if (willOpen) {
-          button.setAttribute('aria-expanded', 'true');
-          document.getElementById(button.getAttribute('aria-controls')).hidden = false;
-        }
-      });
-    });
 
     const contactToggle = document.getElementById('contact-toggle');
     const contactDetails = document.getElementById('contact-details');
