@@ -98,17 +98,10 @@
     .project-link:hover{color:var(--accent)}
     .contact-email{transition:opacity .25s,letter-spacing .25s}
     .contact-email:hover{opacity:.7;letter-spacing:.04em}
-    .cursor-dot,.cursor-ring{position:fixed;top:0;left:0;z-index:9999;pointer-events:none;border-radius:50%;opacity:0;transform:translate(-50%,-50%);transition:opacity .2s, width .25s,height .25s,background .25s,border-color .25s}
-    .cursor-dot{width:6px;height:6px;background:var(--accent)}
-    .cursor-ring{width:34px;height:34px;border:1px solid rgba(215,255,79,.7)}
-    .cursor-ring.is-hover{width:58px;height:58px;background:rgba(215,255,79,.1);border-color:var(--accent)}
-    @media (pointer:fine) and (min-width:761px){body,a,button{cursor:none}.cursor-dot,.cursor-ring{opacity:1}}
     @media(prefers-reduced-motion:reduce){
       .hero-title,.hero-meta,.hero-bottom{animation:none!important}
       .reveal,.reveal-ready .reveal{opacity:1!important;transform:none!important;transition:none!important}
       .project,.project-visual img,.skill,.skill::after{transition:none!important}
-      .cursor-dot,.cursor-ring{display:none!important}
-      body,a,button{cursor:auto}
     }
 
     @media(max-width:760px){
@@ -128,8 +121,6 @@
   </style>
 </head>
 <body>
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <a class="brand" href="#top">KO YOUNG TAE®</a>
