@@ -28,11 +28,6 @@
     .hero-name{font-size:clamp(22px,3vw,42px);font-weight:700;letter-spacing:-.05em}
     .hero-name span{display:block;margin-top:8px;color:var(--gray);font-size:12px;letter-spacing:.14em;font-weight:400}
     .hero-role{text-align:right;color:#d1d1cb;font-size:12px;line-height:1.9;letter-spacing:.12em}
-    .hero-marquee{position:relative;z-index:1;width:calc(100% + 10vw);margin:clamp(34px,5vh,64px) -5vw 0;overflow:hidden;border-top:1px solid rgba(215,255,79,.3);border-bottom:1px solid rgba(215,255,79,.3);padding:13px 0;color:var(--accent);font-size:clamp(11px,1.15vw,15px);font-weight:600;letter-spacing:.18em;white-space:nowrap}
-    .hero-marquee-track{display:flex;width:max-content;animation:marqueeFlow 28s linear infinite}
-    .hero-marquee-track span{display:flex;align-items:center;flex-shrink:0}
-    .hero-marquee-track i{font-style:normal;font-size:1.1em;margin:0 28px;color:var(--white)}
-    @keyframes marqueeFlow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
     .side-year{position:absolute;left:1.6vw;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:left center;color:#777;font-size:11px;letter-spacing:.3em}
     .scroll-note{position:absolute;right:5vw;bottom:30px;color:var(--gray);font-size:10px;letter-spacing:.16em}
     .section{padding:130px 8vw;border-bottom:1px solid var(--line)}
@@ -114,7 +109,6 @@
     @media(prefers-reduced-motion:reduce){
       .hero-title,.hero-meta,.hero-bottom{animation:none!important}
       .hero::before{animation:none!important}
-      .hero-marquee-track{animation:none!important;transform:none!important}
       .reveal,.reveal-ready .reveal{opacity:1!important;transform:none!important;transition:none!important}
       .project,.project-visual img,.skill,.skill::after{transition:none!important}
     }
@@ -123,7 +117,6 @@
       .site-header{padding:22px 6vw}.nav{gap:14px;font-size:10px}.nav a:nth-child(2){display:none}
       .hero{padding:120px 6vw 65px;min-height:90svh}.hero-title{font-size:18vw;letter-spacing:-.09em;margin:10vh 0}
       .hero-meta{font-size:9px}.side-year{display:none}.hero-bottom{align-items:start}.hero-role{font-size:10px}
-      .hero-marquee{width:calc(100% + 12vw);margin-left:-6vw;margin-right:-6vw;font-size:10px;padding:11px 0}.hero-marquee-track i{margin:0 18px}
       .section{padding:88px 6vw}.section-title{margin-bottom:38px}
       .intro-grid{grid-template-columns:1fr;gap:26px}
       .project{grid-template-columns:1fr}.project-visual{min-height:230px;height:58vw;max-height:340px}
@@ -156,12 +149,6 @@
       <div class="hero-bottom">
         <p class="hero-name">고영태<span>KO YOUNG TAE</span></p>
         <p class="hero-role">WEB DESIGN<br>UI·UX DESIGN<br>WEB PUBLISHING</p>
-      </div>
-      <div class="hero-marquee" aria-label="WEB DESIGN · UI UX · PUBLISHING" role="img">
-        <div class="hero-marquee-track" aria-hidden="true">
-          <span>WEB DESIGN <i>✳</i> UI / UX <i>✳</i> PUBLISHING <i>✳</i> CREATIVE THINKING <i>✳</i></span>
-          <span>WEB DESIGN <i>✳</i> UI / UX <i>✳</i> PUBLISHING <i>✳</i> CREATIVE THINKING <i>✳</i></span>
-        </div>
       </div>
       <span class="scroll-note">SCROLL TO EXPLORE ↓</span>
     </section>
