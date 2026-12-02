@@ -245,22 +245,6 @@
       revealTargets.forEach(element => revealObserver.observe(element));
     }
 
-    // Custom cursor is enabled only for fine pointers on larger screens.
-    const cursorDot = document.querySelector('.cursor-dot');
-    const cursorRing = document.querySelector('.cursor-ring');
-    if (window.matchMedia('(pointer: fine) and (min-width: 761px)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      window.addEventListener('mousemove', event => {
-        cursorDot.style.left = event.clientX + 'px';
-        cursorDot.style.top = event.clientY + 'px';
-        cursorRing.style.left = event.clientX + 'px';
-        cursorRing.style.top = event.clientY + 'px';
-      });
-      document.querySelectorAll('a, button, .skill, .project-visual').forEach(element => {
-        element.addEventListener('mouseenter', () => cursorRing.classList.add('is-hover'));
-        element.addEventListener('mouseleave', () => cursorRing.classList.remove('is-hover'));
-      });
-    }
-
     const contactToggle = document.getElementById('contact-toggle');
     const contactDetails = document.getElementById('contact-details');
 
